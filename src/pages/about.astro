@@ -1,0 +1,46 @@
+---
+import Layout from "@layouts/Layout.astro";
+---
+<Layout>
+
+<style>
+  .wl-hero { background: #172432; color: #fff; padding: 16rem 3.2rem 6rem; text-align: center; }
+  .wl-hero h1 { font-family: var(--heading-font); font-size: clamp(3.2rem, 5vw, 5.6rem); font-weight: 400; margin: 0 0 1.6rem; }
+  .wl-hero p { font-size: 2rem; color: rgba(255,255,255,.8); max-width: 72rem; margin: 0 auto; }
+  .wl-hero p a { color: #ff7757; }
+  .wl-wrap { max-width: 120rem; margin: 0 auto; padding: 6rem 3.2rem; }
+  .wl-h2 { font-family: var(--heading-font); font-size: clamp(2.8rem, 4vw, 4rem); color: var(--title-color); margin: 0 0 1.2rem; }
+  .wl-sub { font-size: 1.8rem; color: var(--text-color); margin: 0 0 3.2rem; max-width: 72rem; }
+  .wl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 3.2rem; }
+  .wl-card { border: 1px solid #e5e7eb; border-radius: 1.6rem; overflow: hidden; background: #fff; box-shadow: 0 0.4rem 1.6rem rgba(0,0,0,.06); }
+  .wl-card img { width: 100%; height: 22rem; object-fit: cover; display: block; }
+  .wl-card-body { padding: 2.4rem; }
+  .wl-card-body h3 { font-family: var(--heading-font); font-size: 2.4rem; color: var(--title-color); margin: 0 0 .8rem; }
+  .wl-price { color: #ff7757; font-weight: 700; font-size: 1.8rem; }
+  .wl-card-body p { font-size: 1.6rem; color: var(--text-color); line-height: 1.6; }
+  .wl-btn { display: inline-block; background: #ff7757; color: #fff; border: none; border-radius: 1.2rem; padding: 1.4rem 3rem; font-size: 1.7rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .wl-btn:hover { background: #172432; }
+  .wl-btn:disabled { opacity: .5; cursor: not-allowed; }
+  .wl-filter { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 1.6rem; }
+  .wl-filter button { border: 1px solid #d1d5db; background: #fff; border-radius: 999px; padding: 1rem 2rem; font-size: 1.6rem; cursor: pointer; }
+  .wl-filter button.active { background: #172432; color: #fff; border-color: #172432; }
+  .wl-search { width: 100%; max-width: 56rem; display: block; margin: 0 auto 2.4rem; border: 1px solid #d1d5db; border-radius: 1.2rem; padding: 1.4rem 1.8rem; font-size: 1.7rem; }
+  .wl-table { width: 100%; border-collapse: collapse; font-size: 1.7rem; }
+  .wl-table td { padding: 1.4rem .8rem; border-bottom: 1px solid #eee; }
+  .wl-table td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+  .wl-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; max-width: 72rem; margin: 0 auto; }
+  .wl-form label { display: block; font-size: 1.5rem; font-weight: 600; color: var(--title-color); }
+  .wl-form input, .wl-form select, .wl-form textarea { width: 100%; margin-top: .6rem; border: 1px solid #d1d5db; border-radius: 1rem; padding: 1.2rem 1.4rem; font-size: 1.6rem; font-family: inherit; }
+  .wl-form .full { grid-column: 1 / -1; }
+  .wl-success { display: none; max-width: 72rem; margin: 0 auto; border: 1px solid #86efac; background: #f0fdf4; border-radius: 1.6rem; padding: 3.2rem; text-align: center; }
+  .wl-success.show { display: block; }
+  .wl-success h3 { font-family: var(--heading-font); font-size: 2.6rem; color: #15803d; margin: 0 0 1rem; }
+  .wl-success p { font-size: 1.7rem; color: #374151; }
+  .wl-quote { font-size: 1.8rem; line-height: 1.7; color: #374151; font-style: italic; }
+  .wl-meta { font-size: 1.5rem; color: var(--text-color); margin-top: 1.2rem; }
+  .wl-stars { color: #f59e0b; letter-spacing: .2rem; }
+  @media (max-width: 640px) { .wl-form { grid-template-columns: 1fr; } }
+</style>
+<section class="wl-hero"><h1>The story behind Wanderlust</h1><p>Wanderlust Travel began in 2011, when Maya Thompson came home from three years guiding in Southeast Asia and couldn't find a tour company she'd actually want to travel with — so she started one.</p></section>
+<div class="wl-wrap"><h2 class="wl-h2">Why people travel with us</h2><p class="wl-sub">ATOL protected · ABTA member · Wanderlust Travel Awards 'Top 10 Small Group Operator' 2025 · 4.9★ from 3,800+ Trustpilot reviews · Feefo Gold Trusted Service 2026</p><div class="wl-grid" style="grid-template-columns:repeat(auto-fill,minmax(22rem,1fr))"><div class="wl-card"><div class="wl-card-body"><h3 style="font-size:3.2rem">40,000</h3><p>Happy travellers</p></div></div><div class="wl-card"><div class="wl-card-body"><h3 style="font-size:3.2rem">120</h3><p>Destinations</p></div></div><div class="wl-card"><div class="wl-card-body"><h3 style="font-size:3.2rem">4.9</h3><p>Average review score</p></div></div><div class="wl-card"><div class="wl-card-body"><h3 style="font-size:3.2rem">15</h3><p>Years travelling</p></div></div></div><h2 class="wl-h2" style="margin-top:5rem">Meet the team</h2><div class="wl-grid"><article class="wl-card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80" alt="Maya Thompson" loading="lazy" style="height:26rem" /><div class="wl-card-body"><h3>Maya Thompson</h3><p><span class="wl-price">Founder & Travel Designer</span></p><p>Maya founded Wanderlust in 2011 after three years guiding in Southeast Asia. She has visited 68 countries and still personally checks every new itinerary before it goes on sale.</p></div></article><article class="wl-card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80" alt="Leo Fernandez" loading="lazy" style="height:26rem" /><div class="wl-card-body"><h3>Leo Fernandez</h3><p><span class="wl-price">Head of Tours · Europe</span></p><p>Leo spent a decade leading walking tours in Spain and Italy. He designs our European routes and trains every guide — his rule: no restaurant we wouldn't eat in ourselves.</p></div></article><article class="wl-card"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=1200&q=80" alt="Aiko Tanaka" loading="lazy" style="height:26rem" /><div class="wl-card-body"><h3>Aiko Tanaka</h3><p><span class="wl-price">Asia Specialist</span></p><p>Born in Kyoto, Aiko designs our Japan and Southeast Asia tours. She arranges the temple stays and tea ceremonies that travellers write home about.</p></div></article><article class="wl-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80" alt="Sam Whitaker" loading="lazy" style="height:26rem" /><div class="wl-card-body"><h3>Sam Whitaker</h3><p><span class="wl-price">Customer Care Lead</span></p><p>Sam runs our 24/7 traveller support line. If your flight is cancelled at midnight, Sam is the calm voice who rebooks it — travellers rate him 5 stars by name.</p></div></article></div><h2 class="wl-h2" style="margin-top:5rem">Our story so far</h2><ul style="list-style:none;padding:0"><li style="margin-bottom:1.6rem;font-size:1.7rem;color:#374151"><strong>2011 — Wanderlust founded.</strong> Maya Thompson runs her first tour — 8 travellers, 10 days in Vietnam — from a desk in Covent Garden.</li><li style="margin-bottom:1.6rem;font-size:1.7rem;color:#374151"><strong>2016 — ATOL & ABTA.</strong> The company gains ATOL protection and ABTA membership, and opens its Neal's Yard shop.</li><li style="margin-bottom:1.6rem;font-size:1.7rem;color:#374151"><strong>2021 — Small-group promise.</strong> Signature tours are capped at 12 travellers, and the 24/7 traveller support line launches.</li><li style="margin-bottom:1.6rem;font-size:1.7rem;color:#374151"><strong>2025 — Top 10 operator.</strong> Named one of the UK's Top 10 Small Group Operators at the Wanderlust Travel Awards.</li></ul><p class="wl-sub" style="margin-top:3rem">Our promise: the price you see is the price you pay, groups capped at 12, and a real human on the phone 24/7 while you travel — plus full ATOL financial protection on every booking.</p></div>
+</Layout>

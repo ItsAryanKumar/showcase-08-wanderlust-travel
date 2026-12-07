@@ -1,0 +1,24 @@
+{
+  "title": "Destination gallery",
+  "subtitle": "Our photo gallery from the road — taken by our guides and travellers.",
+  "slider": [
+    {
+      "image": "/images/wanderlust/santorini.jpg"
+    },
+    {
+      "image": "/images/wanderlust/kyoto.jpg"
+    },
+    {
+      "image": "/images/wanderlust/paris.jpg"
+    },
+    {
+      "image": "/images/wanderlust/venice.jpg"
+    },
+    {
+      "image": "/images/wanderlust/lake.jpg"
+    },
+    {
+      "image": "/images/wanderlust/beach.jpg"
+    }
+  ]
+}

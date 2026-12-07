@@ -1,0 +1,39 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "text": "Home"
+    },
+    {
+      "url": "/tours",
+      "text": "Tours"
+    },
+    {
+      "url": "/pricing",
+      "text": "Pricing"
+    },
+    {
+      "url": "/about",
+      "text": "About"
+    },
+    {
+      "url": "/faq",
+      "text": "FAQ"
+    },
+    {
+      "url": "/blog",
+      "text": "Blog"
+    },
+    {
+      "url": "/contact",
+      "text": "Contact"
+    }
+  ],
+  "account": [
+    {
+      "url": "/contact",
+      "text": "Plan my trip",
+      "isButton": true
+    }
+  ]
+}

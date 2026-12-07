@@ -1,0 +1,30 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+
+import icon from 'astro-icon';
+
+import relativeLinks from "astro-relative-links";
+
+// https://astro.build/config
+export default defineConfig({
+  devToolbar: {
+    enabled: false,
+  },
+  compressHTML: false,
+  output: "static",
+  integrations: [
+    relativeLinks(),
+    icon({
+      iconDir: "src/assets/icons",
+      svgoOptions: {
+        plugins: [
+          {
+            name: "removeAttrs",
+            params: { attrs: "(fill|stroke)" },
+          },
+          { name: "removeDimensions" },
+        ],
+      },
+    })
+  ],
+});

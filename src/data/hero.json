@@ -1,0 +1,22 @@
+{
+  "title": "Small-group journeys to the world's best places.",
+  "subtitle": "Handcrafted tours to 120 destinations — real local guides, honest prices, ATOL protection and 24/7 support while you travel.",
+  "slider": [
+    {
+      "image": "/images/Hero 1.webp",
+      "alt": "Traveller looking over a mountain valley at sunrise"
+    },
+    {
+      "image": "/images/Hero 2.webp",
+      "alt": "Friends walking through an old town street"
+    },
+    {
+      "image": "/images/Hero 3.webp",
+      "alt": "Beach with turquoise water and white sand"
+    },
+    {
+      "image": "/images/Hero 4.webp",
+      "alt": "Hiker on a mountain trail above the clouds"
+    }
+  ]
+}

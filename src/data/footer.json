@@ -1,0 +1,85 @@
+{
+  "copyright": "Copyright © Wanderlust Travel 2026 All rights reserved",
+  "menus": [
+    {
+      "title": "Menu",
+      "list": [
+        {
+          "url": "/",
+          "text": "Home"
+        },
+        {
+          "url": "/tours",
+          "text": "Tours"
+        },
+        {
+          "url": "/pricing",
+          "text": "Pricing"
+        },
+        {
+          "url": "/about",
+          "text": "About"
+        },
+        {
+          "url": "/blog",
+          "text": "Blog"
+        }
+      ]
+    },
+    {
+      "title": "Information",
+      "list": [
+        {
+          "url": "/faq",
+          "text": "FAQ"
+        },
+        {
+          "url": "/contact",
+          "text": "Contact"
+        },
+        {
+          "url": "/privacy",
+          "text": "Privacy Policy"
+        },
+        {
+          "url": "/terms",
+          "text": "Terms & Conditions"
+        }
+      ]
+    },
+    {
+      "title": "Contact Info",
+      "list": [
+        {
+          "url": "tel:+442079460550",
+          "text": "+44 20 7946 0550"
+        },
+        {
+          "url": "mailto:hello@wanderlusttravel.co.uk",
+          "text": "hello@wanderlusttravel.co.uk"
+        },
+        {
+          "url": "/contact",
+          "text": "18 Neal's Yard, Covent Garden, London WC2H 9DP"
+        }
+      ]
+    }
+  ],
+  "social": {
+    "title": "Follow us",
+    "list": [
+      {
+        "url": "https://www.instagram.com/",
+        "icon": "instagram"
+      },
+      {
+        "url": "https://www.facebook.com/",
+        "icon": "facebook"
+      },
+      {
+        "url": "https://x.com/",
+        "icon": "twitter"
+      }
+    ]
+  }
+}

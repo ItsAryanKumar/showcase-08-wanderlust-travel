@@ -1,0 +1,46 @@
+---
+import Layout from "@layouts/Layout.astro";
+---
+<Layout>
+
+<style>
+  .wl-hero { background: #172432; color: #fff; padding: 16rem 3.2rem 6rem; text-align: center; }
+  .wl-hero h1 { font-family: var(--heading-font); font-size: clamp(3.2rem, 5vw, 5.6rem); font-weight: 400; margin: 0 0 1.6rem; }
+  .wl-hero p { font-size: 2rem; color: rgba(255,255,255,.8); max-width: 72rem; margin: 0 auto; }
+  .wl-hero p a { color: #ff7757; }
+  .wl-wrap { max-width: 120rem; margin: 0 auto; padding: 6rem 3.2rem; }
+  .wl-h2 { font-family: var(--heading-font); font-size: clamp(2.8rem, 4vw, 4rem); color: var(--title-color); margin: 0 0 1.2rem; }
+  .wl-sub { font-size: 1.8rem; color: var(--text-color); margin: 0 0 3.2rem; max-width: 72rem; }
+  .wl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 3.2rem; }
+  .wl-card { border: 1px solid #e5e7eb; border-radius: 1.6rem; overflow: hidden; background: #fff; box-shadow: 0 0.4rem 1.6rem rgba(0,0,0,.06); }
+  .wl-card img { width: 100%; height: 22rem; object-fit: cover; display: block; }
+  .wl-card-body { padding: 2.4rem; }
+  .wl-card-body h3 { font-family: var(--heading-font); font-size: 2.4rem; color: var(--title-color); margin: 0 0 .8rem; }
+  .wl-price { color: #ff7757; font-weight: 700; font-size: 1.8rem; }
+  .wl-card-body p { font-size: 1.6rem; color: var(--text-color); line-height: 1.6; }
+  .wl-btn { display: inline-block; background: #ff7757; color: #fff; border: none; border-radius: 1.2rem; padding: 1.4rem 3rem; font-size: 1.7rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .wl-btn:hover { background: #172432; }
+  .wl-btn:disabled { opacity: .5; cursor: not-allowed; }
+  .wl-filter { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 1.6rem; }
+  .wl-filter button { border: 1px solid #d1d5db; background: #fff; border-radius: 999px; padding: 1rem 2rem; font-size: 1.6rem; cursor: pointer; }
+  .wl-filter button.active { background: #172432; color: #fff; border-color: #172432; }
+  .wl-search { width: 100%; max-width: 56rem; display: block; margin: 0 auto 2.4rem; border: 1px solid #d1d5db; border-radius: 1.2rem; padding: 1.4rem 1.8rem; font-size: 1.7rem; }
+  .wl-table { width: 100%; border-collapse: collapse; font-size: 1.7rem; }
+  .wl-table td { padding: 1.4rem .8rem; border-bottom: 1px solid #eee; }
+  .wl-table td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+  .wl-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; max-width: 72rem; margin: 0 auto; }
+  .wl-form label { display: block; font-size: 1.5rem; font-weight: 600; color: var(--title-color); }
+  .wl-form input, .wl-form select, .wl-form textarea { width: 100%; margin-top: .6rem; border: 1px solid #d1d5db; border-radius: 1rem; padding: 1.2rem 1.4rem; font-size: 1.6rem; font-family: inherit; }
+  .wl-form .full { grid-column: 1 / -1; }
+  .wl-success { display: none; max-width: 72rem; margin: 0 auto; border: 1px solid #86efac; background: #f0fdf4; border-radius: 1.6rem; padding: 3.2rem; text-align: center; }
+  .wl-success.show { display: block; }
+  .wl-success h3 { font-family: var(--heading-font); font-size: 2.6rem; color: #15803d; margin: 0 0 1rem; }
+  .wl-success p { font-size: 1.7rem; color: #374151; }
+  .wl-quote { font-size: 1.8rem; line-height: 1.7; color: #374151; font-style: italic; }
+  .wl-meta { font-size: 1.5rem; color: var(--text-color); margin-top: 1.2rem; }
+  .wl-stars { color: #f59e0b; letter-spacing: .2rem; }
+  @media (max-width: 640px) { .wl-form { grid-template-columns: 1fr; } }
+</style>
+<section class="wl-hero"><h1>Frequently asked questions</h1><p>Can't find your answer? Call +44 20 7946 0550 or email hello@wanderlusttravel.co.uk — a real person replies within one working day.</p></section>
+<div class="wl-wrap" style="max-width:90rem"><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">Are your prices per person, and what's included? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">All prices are per person based on two sharing, and include return flights from London, accommodation, transfers and the excursions listed on each tour page. Meals are included where stated. What's never included: travel insurance (required), visas, and tips for local guides — we'll always tell you the full cost before you book.</p></details><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">Is my money protected? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">Yes. Wanderlust Travel is ATOL protected (licence 12345) and a member of ABTA, so your money is fully protected if we or an airline fails. All payments are held in a trust account until you travel.</p></details><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">How big are the groups? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">Signature tours are capped at 12 travellers, with an average of 9. Essential tours cap at 16. If you want complete privacy, our tailor-made trips can be fully private with your own guide and driver.</p></details><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">Can I travel solo? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">Absolutely — about a third of our travellers are solo. There's no forced single supplement on most tours: we match solo travellers of the same gender for twin rooms, or you can pay the supplement for your own room.</p></details><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">What if I need to cancel? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">Deposits are £150 per person, refundable up to 60 days before departure. After that, cancellation charges follow the schedule on your booking confirmation — and we strongly recommend travel insurance, which covers most cancellation reasons.</p></details><details style="border:1px solid #e5e7eb;border-radius:1.2rem;padding:2rem;margin-bottom:1.6rem;background:#fff"><summary style="cursor:pointer;font-size:1.9rem;font-weight:600;color:var(--title-color);list-style:none">Do you arrange visas and insurance? <span style="float:right;color:#ff7757">+</span></summary><p style="font-size:1.7rem;line-height:1.7;color:#374151;margin-top:1.2rem">We advise on visa requirements for every destination and can arrange most visas for a £35 fee. Travel insurance is required on all our tours; we can recommend a policy or you can arrange your own — just send us the details before departure.</p></details></div>
+</Layout>

@@ -1,0 +1,46 @@
+---
+import Layout from "@layouts/Layout.astro";
+---
+<Layout>
+
+<style>
+  .wl-hero { background: #172432; color: #fff; padding: 16rem 3.2rem 6rem; text-align: center; }
+  .wl-hero h1 { font-family: var(--heading-font); font-size: clamp(3.2rem, 5vw, 5.6rem); font-weight: 400; margin: 0 0 1.6rem; }
+  .wl-hero p { font-size: 2rem; color: rgba(255,255,255,.8); max-width: 72rem; margin: 0 auto; }
+  .wl-hero p a { color: #ff7757; }
+  .wl-wrap { max-width: 120rem; margin: 0 auto; padding: 6rem 3.2rem; }
+  .wl-h2 { font-family: var(--heading-font); font-size: clamp(2.8rem, 4vw, 4rem); color: var(--title-color); margin: 0 0 1.2rem; }
+  .wl-sub { font-size: 1.8rem; color: var(--text-color); margin: 0 0 3.2rem; max-width: 72rem; }
+  .wl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 3.2rem; }
+  .wl-card { border: 1px solid #e5e7eb; border-radius: 1.6rem; overflow: hidden; background: #fff; box-shadow: 0 0.4rem 1.6rem rgba(0,0,0,.06); }
+  .wl-card img { width: 100%; height: 22rem; object-fit: cover; display: block; }
+  .wl-card-body { padding: 2.4rem; }
+  .wl-card-body h3 { font-family: var(--heading-font); font-size: 2.4rem; color: var(--title-color); margin: 0 0 .8rem; }
+  .wl-price { color: #ff7757; font-weight: 700; font-size: 1.8rem; }
+  .wl-card-body p { font-size: 1.6rem; color: var(--text-color); line-height: 1.6; }
+  .wl-btn { display: inline-block; background: #ff7757; color: #fff; border: none; border-radius: 1.2rem; padding: 1.4rem 3rem; font-size: 1.7rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .wl-btn:hover { background: #172432; }
+  .wl-btn:disabled { opacity: .5; cursor: not-allowed; }
+  .wl-filter { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 1.6rem; }
+  .wl-filter button { border: 1px solid #d1d5db; background: #fff; border-radius: 999px; padding: 1rem 2rem; font-size: 1.6rem; cursor: pointer; }
+  .wl-filter button.active { background: #172432; color: #fff; border-color: #172432; }
+  .wl-search { width: 100%; max-width: 56rem; display: block; margin: 0 auto 2.4rem; border: 1px solid #d1d5db; border-radius: 1.2rem; padding: 1.4rem 1.8rem; font-size: 1.7rem; }
+  .wl-table { width: 100%; border-collapse: collapse; font-size: 1.7rem; }
+  .wl-table td { padding: 1.4rem .8rem; border-bottom: 1px solid #eee; }
+  .wl-table td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+  .wl-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; max-width: 72rem; margin: 0 auto; }
+  .wl-form label { display: block; font-size: 1.5rem; font-weight: 600; color: var(--title-color); }
+  .wl-form input, .wl-form select, .wl-form textarea { width: 100%; margin-top: .6rem; border: 1px solid #d1d5db; border-radius: 1rem; padding: 1.2rem 1.4rem; font-size: 1.6rem; font-family: inherit; }
+  .wl-form .full { grid-column: 1 / -1; }
+  .wl-success { display: none; max-width: 72rem; margin: 0 auto; border: 1px solid #86efac; background: #f0fdf4; border-radius: 1.6rem; padding: 3.2rem; text-align: center; }
+  .wl-success.show { display: block; }
+  .wl-success h3 { font-family: var(--heading-font); font-size: 2.6rem; color: #15803d; margin: 0 0 1rem; }
+  .wl-success p { font-size: 1.7rem; color: #374151; }
+  .wl-quote { font-size: 1.8rem; line-height: 1.7; color: #374151; font-style: italic; }
+  .wl-meta { font-size: 1.5rem; color: var(--text-color); margin-top: 1.2rem; }
+  .wl-stars { color: #f59e0b; letter-spacing: .2rem; }
+  @media (max-width: 640px) { .wl-form { grid-template-columns: 1fr; } }
+</style>
+<section class="wl-hero"><h1>Honest prices, agreed up front</h1><p>The price you see is the price you pay — flights, stays, transfers and listed excursions included.</p></section>
+<div class="wl-wrap"><div class="wl-grid"><article class="wl-card"><div class="wl-card-body"><h3>Essential</h3><p>Flights, stays and the highlights — you explore freely</p><p><span class="wl-price" style="font-size:2.8rem">£1199</span> from, per person</p><ul style="font-size:1.6rem;line-height:1.9;color:#374151;padding-left:2rem"><li>Return flights from London</li><li>Hand-picked 3★–4★ stays</li><li>Airport transfers included</li><li>Guided highlights tour</li><li>24/7 support while travelling</li></ul><p><a href="/contact" class="wl-btn">Browse Essential tours</a></p></div></article><article class="wl-card"><div class="wl-card-body"><h3>Signature</h3><p>Our classic small-group tours, groups of 12 max</p><p><span class="wl-price" style="font-size:2.8rem">£1799</span> from, per person</p><ul style="font-size:1.6rem;line-height:1.9;color:#374151;padding-left:2rem"><li>Everything in Essential</li><li>Local guide throughout</li><li>Most meals included</li><li>Small group — max 12 travellers</li><li>Carbon-offset flights</li></ul><p><a href="/contact" class="wl-btn">Browse Signature tours</a></p></div></article><article class="wl-card"><div class="wl-card-body"><h3>Tailor-Made</h3><p>A holiday designed around you, from scratch</p><p><span class="wl-price" style="font-size:2.8rem">£950</span> from, per person</p><ul style="font-size:1.6rem;line-height:1.9;color:#374151;padding-left:2rem"><li>Dedicated travel designer</li><li>Any destination, any pace</li><li>Private guide & driver options</li><li>Honeymoon & family specialists</li><li>One call to change anything</li></ul><p><a href="/contact" class="wl-btn">Design my trip</a></p></div></article></div><h2 class="wl-h2" style="margin-top:5rem">Full price list</h2><table class="wl-table"><tbody><tr><td>Santorini Slow Escape — 7 days, May–Sep</td><td>from £1,299</td></tr><tr><td>Kyoto in Autumn — 10 days, Oct–Nov</td><td>from £2,499</td></tr><tr><td>Iceland Fire & Ice — 6 days, Sep–Mar</td><td>from £1,799</td></tr><tr><td>Amalfi Coast Classic — 8 days, Apr–Oct</td><td>from £1,899</td></tr><tr><td>Morocco: Desert & Medinas — 8 days</td><td>from £1,199</td></tr><tr><td>Bali Island Hopper — 9 days, year-round</td><td>from £1,499</td></tr><tr><td>Tailor-made holiday (any destination)</td><td>from £950</td></tr><tr><td>Single supplement (most tours)</td><td>+£280–£450</td></tr></tbody></table><p class="wl-sub" style="margin-top:3rem">Our promise: the price you see is the price you pay, groups capped at 12, and a real human on the phone 24/7 while you travel — plus full ATOL financial protection on every booking.</p></div>
+</Layout>

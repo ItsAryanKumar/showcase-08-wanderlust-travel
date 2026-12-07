@@ -1,0 +1,46 @@
+---
+import Layout from "@layouts/Layout.astro";
+---
+<Layout>
+
+<style>
+  .wl-hero { background: #172432; color: #fff; padding: 16rem 3.2rem 6rem; text-align: center; }
+  .wl-hero h1 { font-family: var(--heading-font); font-size: clamp(3.2rem, 5vw, 5.6rem); font-weight: 400; margin: 0 0 1.6rem; }
+  .wl-hero p { font-size: 2rem; color: rgba(255,255,255,.8); max-width: 72rem; margin: 0 auto; }
+  .wl-hero p a { color: #ff7757; }
+  .wl-wrap { max-width: 120rem; margin: 0 auto; padding: 6rem 3.2rem; }
+  .wl-h2 { font-family: var(--heading-font); font-size: clamp(2.8rem, 4vw, 4rem); color: var(--title-color); margin: 0 0 1.2rem; }
+  .wl-sub { font-size: 1.8rem; color: var(--text-color); margin: 0 0 3.2rem; max-width: 72rem; }
+  .wl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 3.2rem; }
+  .wl-card { border: 1px solid #e5e7eb; border-radius: 1.6rem; overflow: hidden; background: #fff; box-shadow: 0 0.4rem 1.6rem rgba(0,0,0,.06); }
+  .wl-card img { width: 100%; height: 22rem; object-fit: cover; display: block; }
+  .wl-card-body { padding: 2.4rem; }
+  .wl-card-body h3 { font-family: var(--heading-font); font-size: 2.4rem; color: var(--title-color); margin: 0 0 .8rem; }
+  .wl-price { color: #ff7757; font-weight: 700; font-size: 1.8rem; }
+  .wl-card-body p { font-size: 1.6rem; color: var(--text-color); line-height: 1.6; }
+  .wl-btn { display: inline-block; background: #ff7757; color: #fff; border: none; border-radius: 1.2rem; padding: 1.4rem 3rem; font-size: 1.7rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .wl-btn:hover { background: #172432; }
+  .wl-btn:disabled { opacity: .5; cursor: not-allowed; }
+  .wl-filter { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 1.6rem; }
+  .wl-filter button { border: 1px solid #d1d5db; background: #fff; border-radius: 999px; padding: 1rem 2rem; font-size: 1.6rem; cursor: pointer; }
+  .wl-filter button.active { background: #172432; color: #fff; border-color: #172432; }
+  .wl-search { width: 100%; max-width: 56rem; display: block; margin: 0 auto 2.4rem; border: 1px solid #d1d5db; border-radius: 1.2rem; padding: 1.4rem 1.8rem; font-size: 1.7rem; }
+  .wl-table { width: 100%; border-collapse: collapse; font-size: 1.7rem; }
+  .wl-table td { padding: 1.4rem .8rem; border-bottom: 1px solid #eee; }
+  .wl-table td:last-child { text-align: right; font-weight: 700; white-space: nowrap; }
+  .wl-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; max-width: 72rem; margin: 0 auto; }
+  .wl-form label { display: block; font-size: 1.5rem; font-weight: 600; color: var(--title-color); }
+  .wl-form input, .wl-form select, .wl-form textarea { width: 100%; margin-top: .6rem; border: 1px solid #d1d5db; border-radius: 1rem; padding: 1.2rem 1.4rem; font-size: 1.6rem; font-family: inherit; }
+  .wl-form .full { grid-column: 1 / -1; }
+  .wl-success { display: none; max-width: 72rem; margin: 0 auto; border: 1px solid #86efac; background: #f0fdf4; border-radius: 1.6rem; padding: 3.2rem; text-align: center; }
+  .wl-success.show { display: block; }
+  .wl-success h3 { font-family: var(--heading-font); font-size: 2.6rem; color: #15803d; margin: 0 0 1rem; }
+  .wl-success p { font-size: 1.7rem; color: #374151; }
+  .wl-quote { font-size: 1.8rem; line-height: 1.7; color: #374151; font-style: italic; }
+  .wl-meta { font-size: 1.5rem; color: var(--text-color); margin-top: 1.2rem; }
+  .wl-stars { color: #f59e0b; letter-spacing: .2rem; }
+  @media (max-width: 640px) { .wl-form { grid-template-columns: 1fr; } }
+</style>
+<section class="wl-hero"><h1>Privacy Policy</h1><p>Wanderlust Travel · 18 Neal's Yard, Covent Garden, London WC2H 9DP</p></section>
+<div class="wl-wrap" style="max-width:90rem"><p style="font-size:1.8rem;line-height:1.8;color:#374151">We take your privacy seriously. This page explains how Wanderlust Travel handles your information and bookings. When you enquire through this site we collect the details you provide — your name, contact details and trip preferences — so we can respond and design your holiday. We never sell your data. Payments are held in a trust account until you travel, and all bookings are ATOL protected (licence 12345). You may ask for a copy of your data, or ask us to delete it, by emailing hello@wanderlusttravel.co.uk. Wanderlust Travel, 18 Neal's Yard, Covent Garden, London WC2H 9DP · +44 20 7946 0550. Last updated: 6 December 2026.</p></div>
+</Layout>

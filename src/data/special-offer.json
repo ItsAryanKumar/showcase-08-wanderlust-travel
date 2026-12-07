@@ -1,0 +1,34 @@
+{
+  "title": "Special offers",
+  "subtitle": "Limited departures at special prices — when they're gone, they're gone.",
+  "slider": [
+    {
+      "title": "Morocco: Desert & Medinas",
+      "text": "8 days from Marrakech to the Sahara, including a night in a desert camp under the stars.",
+      "image": "/images/wanderlust/morocco.jpg",
+      "rating": 5,
+      "price": 1199
+    },
+    {
+      "title": "Bali Island Hopper",
+      "text": "9 days of jungle temples, rice terraces and Ubud's food scene, finishing with three beach days.",
+      "image": "/images/wanderlust/bali.jpg",
+      "rating": 5,
+      "price": 1499
+    },
+    {
+      "title": "Santorini Slow Escape",
+      "text": "7 days in Oia and the caldera: sunset sailing, a vineyard lunch and a free day to do nothing.",
+      "image": "/images/wanderlust/santorini.jpg",
+      "rating": 5,
+      "price": 1299
+    },
+    {
+      "title": "Iceland Fire & Ice",
+      "text": "6 days of waterfalls, black beaches, glacier walks and a hunt for the Northern Lights.",
+      "image": "/images/wanderlust/iceland.jpg",
+      "rating": 5,
+      "price": 1799
+    }
+  ]
+}

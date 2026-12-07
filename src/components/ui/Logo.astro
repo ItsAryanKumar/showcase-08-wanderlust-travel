@@ -1,0 +1,36 @@
+---
+import LogoSVG from "@assets/logo.svg";
+
+interface Props {
+  type: "full" | "short";
+}
+
+const { type } = Astro.props;
+---
+
+<a href="/" class="logo">
+  <LogoSVG />
+  {
+    type === "full" && <span class="logo-text">Wanderlust</span>
+  }
+</a>
+
+<style is:global>
+@layer components {
+  .logo {
+    display: inline-flex;
+    max-width: 24.5rem;
+    align-items: center;
+    gap: 0.8rem;
+    color: currentColor;
+    text-decoration: none;
+  }
+  .logo-text {
+    font-family: var(--heading-font);
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+}
+</style>

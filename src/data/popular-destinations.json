@@ -1,0 +1,26 @@
+{
+  "title": "Popular destinations",
+  "subtitle": "Most loved journeys from our travellers — small groups, local guides, honest prices.",
+  "slider": [
+    {
+      "title": "Santorini Slow Escape",
+      "location": "Greece · 7 days · from £1,299",
+      "image": "/images/wanderlust/santorini.jpg"
+    },
+    {
+      "title": "Kyoto in Autumn",
+      "location": "Japan · 10 days · from £2,499",
+      "image": "/images/wanderlust/kyoto.jpg"
+    },
+    {
+      "title": "Iceland Fire & Ice",
+      "location": "Iceland · 6 days · from £1,799",
+      "image": "/images/wanderlust/iceland.jpg"
+    },
+    {
+      "title": "Amalfi Coast Classic",
+      "location": "Italy · 8 days · from £1,899",
+      "image": "/images/wanderlust/amalfi.jpg"
+    }
+  ]
+}

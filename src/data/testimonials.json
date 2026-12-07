@@ -1,0 +1,48 @@
+{
+  "title": "Traveller's Experiences",
+  "subtitle": "Real feedback from real travellers — every review published in full.",
+  "slider": [
+    {
+      "name": "Emma & Tom Richardson",
+      "position": "Kyoto in Autumn, October 2025",
+      "image": "/images/testimonials/01.jpg",
+      "rating": 5,
+      "text": "Our Kyoto trip was the best holiday we've ever had. Twelve people, a guide who grew up there, and not a single tourist-trap lunch. We rebooked for Morocco before we even landed home."
+    },
+    {
+      "name": "Margaret Ellis",
+      "position": "Iceland Fire & Ice, February 2026",
+      "image": "/images/testimonials/02.jpg",
+      "rating": 5,
+      "text": "I was nervous about travelling solo at 62. The group was lovely, the pace was kind, and our guide checked on me every day without making a fuss of it."
+    },
+    {
+      "name": "Daniel & Priya Shah",
+      "position": "Amalfi Coast Classic, June 2025",
+      "image": "/images/testimonials/03.jpg",
+      "rating": 5,
+      "text": "They rebooked our flights within an hour when our airline cancelled. We lost half a day; without Wanderlust we'd have lost the whole trip."
+    },
+    {
+      "name": "Sophie & James Turner",
+      "position": "Tailor-made Bali honeymoon, September 2025",
+      "image": "/images/testimonials/01.jpg",
+      "rating": 5,
+      "text": "The tailor-made honeymoon was perfect down to the last detail — a table we'd never have found ourselves in Ubud, and a note from the hotel on our anniversary."
+    },
+    {
+      "name": "Alan Brooks",
+      "position": "Five-time traveller · Review, March 2026",
+      "image": "/images/testimonials/02.jpg",
+      "rating": 5,
+      "text": "I've done five Wanderlust tours now. The groups stay small, the guides are brilliant, and the price on the website is the price you pay."
+    },
+    {
+      "name": "The Osei Family",
+      "position": "Morocco family tour, April 2026",
+      "image": "/images/testimonials/03.jpg",
+      "rating": 5,
+      "text": "As a family of five with a wheelchair user, we expected compromises. Wanderlust checked every hotel and transfer personally. My daughter still talks about the desert camp."
+    }
+  ]
+}
